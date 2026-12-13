@@ -1,0 +1,5 @@
+# FHD_Nanotech v2.0 Binary Asset SHA-256 Manifest
+# Release Archive: FHD_Nanotech_v2.0_PKG_LOSSLESS.zip
+# Release SHA-256: 89f3de173ecb17605e42cece6b8cf4acbeebb9d1ee6f564d258484b6631ac227
+
+e6868b8a2766b4d581abf3535d40dc334e8f48e51e34d2f6ce212774a3fb1b42    75203035  Mods/FHD_MODS/FHD_Nanotech/FHD_Nanotech.pkg

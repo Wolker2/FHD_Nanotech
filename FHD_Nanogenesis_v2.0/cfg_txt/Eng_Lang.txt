@@ -1,0 +1,306 @@
+FHDNG ^ {
+  Names ^ {
+    171=Nanogenesis
+    172=Symbiont
+    173=Aeon
+    174=Construct
+    175=Atlas
+    176=Aurora
+    177=Helios
+    178=Irida
+  }
+}
+FHDNT ^ {
+  Nanogenesis26=1
+  Portraits13 ^ {
+    171=GI,Bm.FHDNG.2Portrait
+    172=GI,Bm.FHDNG.V52.2Portrait
+    173=GI,Bm.FHDNG.V53.2Portrait
+    174=GI,Bm.FHDNG.V54.2Portrait
+    175=GI,Bm.FHDNG.V55.2Portrait
+    176=GI,Bm.FHDNG.V56.2Portrait
+    177=GI,Bm.FHDNG.V57.2Portrait
+    178=GI,Bm.FHDNG.V58.2Portrait
+  }
+  Skins ^ {
+    171=FHDNG_Nanogenesis
+    172=FHDNG_Symbiont
+    173=FHDNG_Aeon
+    174=FHDNG_Constructor
+    175=FHDNG_Atlas
+    176=FHDNG_Aurora
+    177=FHDNG_Helios
+    178=FHDNG_Irida
+    Allowed ^ {
+      171=1
+      172=1
+      173=1
+      174=1
+      175=1
+      176=1
+      177=1
+      178=1
+    }
+    Count=178
+    Files ^ {
+      171 ^ {
+        a=data\Items\Hull\2Hull_FHDNG_Nanogenesis_a.gai
+        i=data\Items\Hull\2Hull_FHDNG_Nanogenesis_i.gi
+        s=data\Items\Hull\2Hull_FHDNG_Nanogenesis_s.gi
+      }
+      172 ^ {
+        a=data\Variants\52\Items\2Hull_FHDNG_Symbiont_a.gai
+        i=data\Variants\52\Items\2Hull_FHDNG_Symbiont_i.gi
+        s=data\Variants\52\Items\2Hull_FHDNG_Symbiont_s.gi
+      }
+      173 ^ {
+        a=data\Variants\53\Items\2Hull_FHDNG_Aeon_a.gai
+        i=data\Variants\53\Items\2Hull_FHDNG_Aeon_i.gi
+        s=data\Variants\53\Items\2Hull_FHDNG_Aeon_s.gi
+      }
+      174 ^ {
+        a=data\Variants\54\Items\2Hull_FHDNG_Constructor_a.gai
+        i=data\Variants\54\Items\2Hull_FHDNG_Constructor_i.gi
+        s=data\Variants\54\Items\2Hull_FHDNG_Constructor_s.gi
+      }
+      175 ^ {
+        a=data\Variants\55\Items\2Hull_FHDNG_Atlas_a.gai
+        i=data\Variants\55\Items\2Hull_FHDNG_Atlas_i.gi
+        s=data\Variants\55\Items\2Hull_FHDNG_Atlas_s.gi
+      }
+      176 ^ {
+        a=data\Variants\56\Items\2Hull_FHDNG_Aurora_a.gai
+        i=data\Variants\56\Items\2Hull_FHDNG_Aurora_i.gi
+        s=data\Variants\56\Items\2Hull_FHDNG_Aurora_s.gi
+      }
+      177 ^ {
+        a=data\Variants\57\Items\2Hull_FHDNG_Helios_a.gai
+        i=data\Variants\57\Items\2Hull_FHDNG_Helios_i.gi
+        s=data\Variants\57\Items\2Hull_FHDNG_Helios_s.gi
+      }
+      178 ^ {
+        a=data\Variants\58\Items\2Hull_FHDNG_Irida_a.gai
+        i=data\Variants\58\Items\2Hull_FHDNG_Irida_i.gi
+        s=data\Variants\58\Items\2Hull_FHDNG_Irida_s.gi
+      }
+    }
+  }
+}
+MicroModuls ^ {
+  FHDNT_Skin171 ^ {
+    Color=67,232,204
+    Cost=100
+    CustomTag=FHDNT_Skin171
+    Equipments=Hull
+    KindGraph=FHDNG_Nanogenesis
+    LockedAcryn=3
+    Name=Nanogenesis
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+    Text=Nanogenesis — evolutionary nanobot colony. Special hull appearance.
+  }
+  FHDNT_Skin172 ^ {
+    Color=70,237,204
+    Cost=100
+    CustomTag=FHDNT_Skin172
+    Equipments=Hull
+    KindGraph=FHDNG_Symbiont
+    LockedAcryn=3
+    Name=Symbiont
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+    Text=Symbiont — evolutionary nanobot colony. Special hull appearance.
+  }
+  FHDNT_Skin173 ^ {
+    Color=94,177,255
+    Cost=100
+    CustomTag=FHDNT_Skin173
+    Equipments=Hull
+    KindGraph=FHDNG_Aeon
+    LockedAcryn=3
+    Name=Aeon
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+    Text=Aeon — evolutionary nanobot colony. Special hull appearance.
+  }
+  FHDNT_Skin174 ^ {
+    Color=169,218,225
+    Cost=100
+    CustomTag=FHDNT_Skin174
+    Equipments=Hull
+    KindGraph=FHDNG_Constructor
+    LockedAcryn=3
+    Name=Construct
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+    Text=Construct — evolutionary nanobot colony. Special hull appearance.
+  }
+  FHDNT_Skin175 ^ {
+    Color=167,207,214
+    Cost=100
+    CustomTag=FHDNT_Skin175
+    Equipments=Hull
+    KindGraph=FHDNG_Atlas
+    LockedAcryn=3
+    Name=Atlas
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+    Text=Atlas — evolutionary nanobot colony. Special hull appearance.
+  }
+  FHDNT_Skin176 ^ {
+    Color=167,207,214
+    Cost=100
+    CustomTag=FHDNT_Skin176
+    Equipments=Hull
+    KindGraph=FHDNG_Aurora
+    LockedAcryn=3
+    Name=Aurora
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+    Text=Aurora — evolutionary nanobot colony. Special hull appearance.
+  }
+  FHDNT_Skin177 ^ {
+    Color=167,207,214
+    Cost=100
+    CustomTag=FHDNT_Skin177
+    Equipments=Hull
+    KindGraph=FHDNG_Helios
+    LockedAcryn=3
+    Name=Helios
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+    Text=Helios — evolutionary nanobot colony. Special hull appearance.
+  }
+  FHDNT_Skin178 ^ {
+    Color=167,207,214
+    Cost=100
+    CustomTag=FHDNT_Skin178
+    Equipments=Hull
+    KindGraph=FHDNG_Irida
+    LockedAcryn=3
+    Name=Irida
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+    Text=Irida — evolutionary nanobot colony. Special hull appearance.
+  }
+  FHDNT_UsedSkin171 ^ {
+    Cost=100
+    CustomTag=FHDNT_UsedSkin171
+    Equipments=Hull
+    LockedAcryn=3
+    Name=
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+  }
+  FHDNT_UsedSkin172 ^ {
+    Cost=100
+    CustomTag=FHDNT_UsedSkin172
+    Equipments=Hull
+    LockedAcryn=3
+    Name=
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+  }
+  FHDNT_UsedSkin173 ^ {
+    Cost=100
+    CustomTag=FHDNT_UsedSkin173
+    Equipments=Hull
+    LockedAcryn=3
+    Name=
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+  }
+  FHDNT_UsedSkin174 ^ {
+    Cost=100
+    CustomTag=FHDNT_UsedSkin174
+    Equipments=Hull
+    LockedAcryn=3
+    Name=
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+  }
+  FHDNT_UsedSkin175 ^ {
+    Cost=100
+    CustomTag=FHDNT_UsedSkin175
+    Equipments=Hull
+    LockedAcryn=3
+    Name=
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+  }
+  FHDNT_UsedSkin176 ^ {
+    Cost=100
+    CustomTag=FHDNT_UsedSkin176
+    Equipments=Hull
+    LockedAcryn=3
+    Name=
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+  }
+  FHDNT_UsedSkin177 ^ {
+    Cost=100
+    CustomTag=FHDNT_UsedSkin177
+    Equipments=Hull
+    LockedAcryn=3
+    Name=
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+  }
+  FHDNT_UsedSkin178 ^ {
+    Cost=100
+    CustomTag=FHDNT_UsedSkin178
+    Equipments=Hull
+    LockedAcryn=3
+    Name=
+    NonSearchable=1
+    Owner=FHDNT_InternalOnly
+    Priority=100
+    Size=100
+    Special=1
+  }
+}

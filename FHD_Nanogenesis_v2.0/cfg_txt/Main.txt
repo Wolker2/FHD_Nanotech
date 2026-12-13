@@ -1,0 +1,200 @@
+Data ^ {
+  SE ^ {
+    Ship ^ {
+      Akrin ^ {
+        FHDNG_Aeon ^ {
+          1ImageP=GI,Bm.FHDNG.V53.1Portrait
+          2ImageP=GI,Bm.FHDNG.V53.2Portrait
+          Anim ^ {
+            0=1,[70,50-99]
+            Normal=2,[70,0-49]
+          }
+          AnimS ^ {
+            Normal=2,[70,0-49]
+          }
+          Image=Bm.FHDNG.V53.Ship
+          ImageMap=Bm.Ship.SpecialMap
+          ImageS=Bm.FHDNG.V53.Ships
+          PosZ=Ship
+          SizeImage=128,128
+          SmeCenterImage=64,64
+          SmeImage=64,64
+          SmeImageMap=2,2
+          StateTime=2000
+          Tail1=52,102
+          Tail2=64,106
+          Tail3=77,102
+          TailPrefix=FHDNG_53_
+        }
+        FHDNG_Atlas ^ {
+          1ImageP=GI,Bm.FHDNG.V55.1Portrait
+          2ImageP=GI,Bm.FHDNG.V55.2Portrait
+          Anim ^ {
+            0=1,[70,50-99]
+            Normal=2,[70,0-49]
+          }
+          AnimS ^ {
+            Normal=2,[70,0-49]
+          }
+          Image=Bm.FHDNG.V55.Ship
+          ImageMap=Bm.Ship.SpecialMap
+          ImageS=Bm.FHDNG.V55.Ships
+          PosZ=Ship
+          SizeImage=128,128
+          SmeCenterImage=64,64
+          SmeImage=64,64
+          SmeImageMap=2,2
+          StateTime=2000
+          Tail1=43,100
+          Tail2=64,102
+          Tail3=85,100
+          TailPrefix=FHDNG_55_
+        }
+        FHDNG_Aurora ^ {
+          1ImageP=GI,Bm.FHDNG.V56.1Portrait
+          2ImageP=GI,Bm.FHDNG.V56.2Portrait
+          Anim ^ {
+            0=1,[70,50-99]
+            Normal=2,[70,0-49]
+          }
+          AnimS ^ {
+            Normal=2,[70,0-49]
+          }
+          Image=Bm.FHDNG.V56.Ship
+          ImageMap=Bm.Ship.SpecialMap
+          ImageS=Bm.FHDNG.V56.Ships
+          PosZ=Ship
+          SizeImage=128,128
+          SmeCenterImage=64,64
+          SmeImage=64,64
+          SmeImageMap=2,2
+          StateTime=2000
+          Tail1=51,98
+          Tail2=65,100
+          Tail3=77,98
+          TailPrefix=FHDNG_56_
+        }
+        FHDNG_Constructor ^ {
+          1ImageP=GI,Bm.FHDNG.V54.1Portrait
+          2ImageP=GI,Bm.FHDNG.V54.2Portrait
+          Anim ^ {
+            0=1,[70,50-99]
+            Normal=2,[70,0-49]
+          }
+          AnimS ^ {
+            Normal=2,[70,0-49]
+          }
+          Image=Bm.FHDNG.V54.Ship
+          ImageMap=Bm.Ship.SpecialMap
+          ImageS=Bm.FHDNG.V54.Ships
+          PosZ=Ship
+          SizeImage=128,128
+          SmeCenterImage=64,64
+          SmeImage=64,64
+          SmeImageMap=2,2
+          StateTime=2000
+          Tail1=49,99
+          Tail2=64,100
+          Tail3=79,99
+          TailPrefix=FHDNG_54_
+        }
+        FHDNG_Helios ^ {
+          1ImageP=GI,Bm.FHDNG.V57.1Portrait
+          2ImageP=GI,Bm.FHDNG.V57.2Portrait
+          Anim ^ {
+            0=1,[70,50-99]
+            Normal=2,[70,0-49]
+          }
+          AnimS ^ {
+            Normal=2,[70,0-49]
+          }
+          Image=Bm.FHDNG.V57.Ship
+          ImageMap=Bm.Ship.SpecialMap
+          ImageS=Bm.FHDNG.V57.Ships
+          PosZ=Ship
+          SizeImage=128,128
+          SmeCenterImage=64,64
+          SmeImage=64,64
+          SmeImageMap=2,2
+          StateTime=2000
+          Tail1=49,98
+          Tail2=64,102
+          Tail3=79,98
+          TailPrefix=FHDNG_57_
+        }
+        FHDNG_Irida ^ {
+          1ImageP=GI,Bm.FHDNG.V58.1Portrait
+          2ImageP=GI,Bm.FHDNG.V58.2Portrait
+          Anim ^ {
+            0=1,[70,50-99]
+            Normal=2,[70,0-49]
+          }
+          AnimS ^ {
+            Normal=2,[70,0-49]
+          }
+          Image=Bm.FHDNG.V58.Ship
+          ImageMap=Bm.Ship.SpecialMap
+          ImageS=Bm.FHDNG.V58.Ships
+          PosZ=Ship
+          SizeImage=128,128
+          SmeCenterImage=64,64
+          SmeImage=64,64
+          SmeImageMap=2,2
+          StateTime=2000
+          Tail1=49,96
+          Tail2=64,102
+          Tail3=80,96
+          TailPrefix=FHDNG_58_
+        }
+        FHDNG_Nanogenesis ^ {
+          1ImageP=GI,Bm.FHDNG.1Portrait
+          2ImageP=GI,Bm.FHDNG.2Portrait
+          Anim ^ {
+            0=1,[70,50-99]
+            Normal=2,[70,0-49]
+          }
+          AnimS ^ {
+            Normal=2,[70,0-49]
+          }
+          Image=Bm.FHDNG.Ship
+          ImageMap=Bm.Ship.SpecialMap
+          ImageS=Bm.FHDNG.Ships
+          PosZ=Ship
+          SizeImage=128,128
+          SmeCenterImage=64,64
+          SmeImage=64,64
+          SmeImageMap=2,2
+          StateTime=2000
+          Tail1=49,99
+          Tail2=64,101
+          Tail3=80,99
+          TailPrefix=FHDNG_
+        }
+        FHDNG_Symbiont ^ {
+          1ImageP=GI,Bm.FHDNG.V52.1Portrait
+          2ImageP=GI,Bm.FHDNG.V52.2Portrait
+          Anim ^ {
+            0=1,[70,50-99]
+            Normal=2,[70,0-49]
+          }
+          AnimS ^ {
+            Normal=2,[70,0-49]
+          }
+          Image=Bm.FHDNG.V52.Ship
+          ImageMap=Bm.Ship.SpecialMap
+          ImageS=Bm.FHDNG.V52.Ships
+          PosZ=Ship
+          SizeImage=128,128
+          SmeCenterImage=64,64
+          SmeImage=64,64
+          SmeImageMap=2,2
+          StateTime=2000
+          Tail1=46,95
+          Tail2=64,98
+          Tail3=82,95
+          TailPrefix=FHDNG_52_
+        }
+      }
+    }
+  }
+}
